@@ -21,7 +21,7 @@ FULL JOIN – All rows from both tables
 
 CROSS JOIN (optional) – Cartesian product
 
-📖 Key Concepts Practiced
+## Key Concepts Practiced
 
 Creating related tables (Customers, Orders)
 
